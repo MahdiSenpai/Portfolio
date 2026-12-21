@@ -69,7 +69,7 @@ export default function About() {
             </div>
 
             <p className="text-gray-300 leading-relaxed">
-              Passionné par la <span className="text-cyan-400 font-semibold">donnée</span> et les <span className="text-cyan-400 font-semibold">systèmes d'information</span>, je recherche une opportunité professionnelle en tant que Chef de projet, Data Analyst ou Data Owner.
+              Passionné par la <span className="text-cyan-400 font-semibold">donnée</span> et les <span className="text-cyan-400 font-semibold">systèmes d'information</span>, je recherche une opportunité professionnelle en tant que Chef de projet, Data Analyst ou Data Manager.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
