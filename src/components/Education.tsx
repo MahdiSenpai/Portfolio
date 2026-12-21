@@ -48,7 +48,7 @@ export default function Education() {
       school: 'IUT de Bayonne et du Pays Basque',
       location: 'Anglet, France',
       color: 'from-emerald-500 to-green-500',
-      year: '2024',
+      year: '2022 – 2025',
     },
     {
       degree: 'Masters spécialisés',
