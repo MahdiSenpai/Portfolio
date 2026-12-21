@@ -48,7 +48,6 @@ export default function Education() {
       school: 'IUT de Bayonne et du Pays Basque',
       location: 'Anglet, France',
       color: 'from-emerald-500 to-green-500',
-      current: true,
       year: '2024',
     },
     {
@@ -57,6 +56,7 @@ export default function Education() {
       specialty: "Consulting et Management des Systèmes d'Information",
       location: 'Montpellier, France',
       color: 'from-green-500 to-blue-500',
+      current: true,
       year: '2025',
     },
     {
@@ -65,6 +65,7 @@ export default function Education() {
       specialty: 'Recherche et Études en Management',
       location: 'Montpellier, France',
       color: 'from-blue-500 to-cyan-500',
+      current: true,
       year: '2026',
     },
   ];
