@@ -73,7 +73,11 @@ export default function About() {
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              J'ai développé de solides compétences en analyse, gestion de projet et exploitation de la data. Mon objectif est de contribuer à des projets à forte valeur ajoutée en transformant les données en véritables leviers de décision.
+              Fort de plus de <span className="text-cyan-400 font-semibold">5 ans d'expérience dans l'informatique</span>, de <span className="text-cyan-400 font-semibold">3 ans dans l'industrie agroalimentaire</span> et de plus de <span className="text-cyan-400 font-semibold">4 ans d'études supérieures</span>, j'ai développé une double compréhension des enjeux techniques et des réalités métier.
+            </p>
+
+            <p className="text-gray-300 leading-relaxed">
+              Mes compétences couvrent l'analyse de données, la Business Intelligence, la gestion de projet et les systèmes d'information. Je souhaite mettre cette expérience au service d'une entreprise dans le cadre d'un <span className="text-cyan-400 font-semibold">CDI</span>.
             </p>
 
             <div className="pt-4">
