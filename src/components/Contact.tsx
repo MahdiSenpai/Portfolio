@@ -21,17 +21,50 @@ export default function Contact() {
   const { ref, isVisible } = useReveal();
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
+  const [isSending, setIsSending] = useState(false);
+  const [error, setError] = useState('');
   const [focusedField, setFocusedField] = useState<string | null>(null);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => setSubmitted(false), 3000);
-    setFormData({ name: '', email: '', message: '' });
+    if (isSending) return;
+
+    setIsSending(true);
+    setError('');
+    setSubmitted(false);
+
+    try {
+      const response = await fetch('https://api.emailjs.com/api/v1.0/email/send', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          service_id: 'service_9dgm08j',
+          template_id: 'template_0xao3dj',
+          user_id: 'A1Zn6syEAiuT4yql2',
+          template_params: {
+            name: formData.name,
+            email: formData.email,
+            message: formData.message,
+          },
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('EmailJS a refusé l’envoi du message.');
+      }
+
+      setSubmitted(true);
+      setFormData({ name: '', email: '', message: '' });
+      window.setTimeout(() => setSubmitted(false), 5000);
+    } catch (err) {
+      setError("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email.");
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const contactMethods = [
@@ -199,18 +232,24 @@ export default function Contact() {
 
               <button
                 type="submit"
-                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-[1.02] relative overflow-hidden group"
+                disabled={isSending}
+                className="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-[1.02] relative overflow-hidden group disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
               >
                 <span className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <span className="relative flex items-center gap-2">
                   <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                  Envoyer le message
+                  {isSending ? 'Envoi en cours...' : 'Envoyer le message'}
                 </span>
               </button>
 
               {submitted && (
-                <div className="p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-lg text-emerald-400 text-sm text-center animate-scale-in">
-                  Message envoyé avec succès! Merci de m'avoir contacté.
+                <div role="status" className="p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-lg text-emerald-400 text-sm text-center animate-scale-in">
+                  Message envoyé avec succès ! Merci de m'avoir contacté.
+                </div>
+              )}
+              {error && (
+                <div role="alert" className="p-4 bg-red-500/10 border border-red-500/30 rounded-lg text-red-400 text-sm text-center">
+                  {error}
                 </div>
               )}
             </form>
