@@ -57,7 +57,7 @@ export default function Education() {
       location: 'Montpellier, France',
       color: 'from-green-500 to-blue-500',
       current: true,
-      year: '2025',
+      year: '2025 – 2027',
     },
     {
       degree: 'Master de recherche',
@@ -66,7 +66,7 @@ export default function Education() {
       location: 'Montpellier, France',
       color: 'from-blue-500 to-cyan-500',
       current: true,
-      year: '2026',
+      year: '2026 – 2027',
     },
   ];
 
