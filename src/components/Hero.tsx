@@ -65,8 +65,8 @@ export default function Hero() {
     70, 35, 1800
   );
 
-  const projectCount = useCountUp(6, 2000, statsVisible);
-  const langCount = useCountUp(9, 2000, statsVisible);
+  const projectCount = useCountUp(5, 2000, statsVisible);
+  const langCount = useCountUp(3, 2000, statsVisible);
   const yearCount = useCountUp(4, 2000, statsVisible);
 
   useEffect(() => {
@@ -136,15 +136,15 @@ export default function Hero() {
         >
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{projectCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Projets</p>
+            <p className="text-gray-500 text-xs mt-1">Ans en informatique</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{langCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Langages</p>
+            <p className="text-gray-500 text-xs mt-1">Ans en industrie</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{yearCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Années</p>
+            <p className="text-gray-500 text-xs mt-1">Ans d'études</p>
           </div>
         </div>
 
