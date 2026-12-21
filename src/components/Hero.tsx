@@ -141,7 +141,7 @@ export default function Hero() {
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{langCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Langages</p>
+            <p className="text-gray-500 text-xs mt-1">Langages informatiques</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{itYearsCount}+</p>
