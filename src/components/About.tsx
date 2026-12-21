@@ -51,7 +51,7 @@ export default function About() {
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition-opacity duration-500" />
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-0 group-hover:opacity-30 transition-opacity duration-700 animate-pulse" />
             <img
-              src="https://www.le-cabrh.fr/images/media/443107/developpeur-web.jpg"
+              src="${import.meta.env.BASE_URL}portfolio-photo.jpg"
               alt="Profile"
               className="relative rounded-2xl shadow-2xl w-full group-hover:scale-[1.02] transition-transform duration-500"
             />
