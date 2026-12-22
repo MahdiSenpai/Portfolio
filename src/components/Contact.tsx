@@ -63,7 +63,7 @@ export default function Contact() {
       setFormData({ name: '', email: '', message: '' });
       window.setTimeout(() => setSubmitted(false), 5000);
     } catch {
-      setError("{t("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email.")}");
+      setError(t("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email."));
     } finally {
       setIsSending(false);
     }
