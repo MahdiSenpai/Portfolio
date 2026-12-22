@@ -82,7 +82,7 @@ export default function About() {
             <p className="text-gray-300 leading-relaxed">{t('ABOUT_P4')}</p>
 
             <div className="pt-4">
-              <h4 className="text-white font-semibold mb-3">Mon objectif professionnel</h4>
+              <h4 className="text-white font-semibold mb-3">{t('Mon objectif professionnel')}</h4>
               <p className="text-gray-400">{t('ABOUT_GOAL')}</p>
             </div>
             </div>
@@ -99,14 +99,14 @@ export default function About() {
                   className="glass glass-hover rounded-xl p-5 transition-all magnetic-hover"
                   style={{ animationDelay: `${i * 0.1}s` }}
                 >
-                  <p className="text-cyan-400 font-semibold mb-3">{skillGroup.category}</p>
+                  <p className="text-cyan-400 font-semibold mb-3">{t(skillGroup.category)}</p>
                   <div className="flex flex-wrap gap-2">
                     {skillGroup.items.map((skill) => (
                       <span
                         key={t(skill)}
                         className="text-sm bg-cyan-500/10 text-cyan-300 px-3 py-1.5 rounded-lg border border-cyan-500/20 hover:border-cyan-500/50 hover:bg-cyan-500/20 transition-all cursor-default"
                       >
-                        {skill}
+                        {t(skill)}
                       </span>
                     ))}
                   </div>
