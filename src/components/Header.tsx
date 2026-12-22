@@ -75,8 +75,9 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="hidden md:flex items-center gap-2 ml-3">
+          <div className="hidden md:flex items-center gap-2 ml-3 shrink-0" aria-label="Sélection de la langue">
             <Languages size={17} className="text-cyan-400" />
+            <span className="text-xs text-gray-400">Langue</span>
             <select aria-label="Choose language" value={language} onChange={e => setLanguage(e.target.value as Language)} className="bg-slate-900/80 border border-cyan-500/30 text-gray-200 rounded-lg px-2 py-2 text-sm focus:outline-none focus:border-cyan-400">
               <option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="ja">🇯🇵 日本語</option><option value="it">🇮🇹 Italiano</option><option value="es">🇪🇸 Español</option>
             </select>
@@ -93,11 +94,11 @@ export default function Header() {
         {/* Mobile menu */}
         <div
           className={`md:hidden overflow-hidden transition-all duration-500 ${
-            isOpen ? 'max-h-80 opacity-100' : 'max-h-0 opacity-0'
+            isOpen ? 'max-h-[28rem] opacity-100' : 'max-h-0 opacity-0'
           }`}
         >
           <nav className="pb-4 space-y-1">
-            <div className="px-4 py-2"><label className="block text-xs text-gray-500 mb-1">Language / Langue</label><select aria-label="Choose language" value={language} onChange={e => setLanguage(e.target.value as Language)} className="w-full bg-slate-900 border border-cyan-500/30 text-gray-200 rounded-lg px-3 py-2"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="ja">🇯🇵 日本語</option><option value="it">🇮🇹 Italiano</option><option value="es">🇪🇸 Español</option></select></div>
+            <div className="px-4 py-2"><label className="block text-xs text-gray-400 mb-1">Choisir la langue</label><select aria-label="Choose language" value={language} onChange={e => setLanguage(e.target.value as Language)} className="w-full bg-slate-900 border border-cyan-500/30 text-gray-200 rounded-lg px-3 py-2"><option value="fr">🇫🇷 Français</option><option value="en">🇬🇧 English</option><option value="ja">🇯🇵 日本語</option><option value="it">🇮🇹 Italiano</option><option value="es">🇪🇸 Español</option></select></div>
             {navItems.map((item, i) => (
               <a
                 key={item.id}
