@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 function useReveal() {
   const ref = useRef<HTMLDivElement>(null);
@@ -18,6 +19,7 @@ function useReveal() {
 }
 
 export default function Projects() {
+  const { t } = useLanguage();
   const { ref, isVisible } = useReveal();
   const [activeFilter, setActiveFilter] = useState('all');
   const [hoveredId, setHoveredId] = useState<number | null>(null);
@@ -74,10 +76,10 @@ export default function Projects() {
   ];
 
   const categories = [
-    { id: 'all', label: 'Tous' },
-    { id: 'management', label: 'Gestion' },
+    { id: 'all', label: t('Tous') },
+    { id: 'management', label: t('Gestion') },
     { id: 'fullstack', label: 'Full Stack' },
-    { id: 'algorithms', label: 'Algorithmes' },
+    { id: 'algorithms', label: t('Algorithmes') },
     { id: 'frontend', label: 'Frontend' },
     { id: 'ecommerce', label: 'E-commerce' },
   ];
@@ -89,9 +91,9 @@ export default function Projects() {
       <div className="max-w-6xl mx-auto">
         <div className={`text-center mb-12 ${isVisible ? 'animate-slide-in-up' : 'opacity-0'}`}>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-            Mes <span className="shimmer-text">Projets</span>
+            {t('Mes')} <span className="shimmer-text">{t('Projets')}</span>
           </h2>
-          <p className="text-gray-400 text-lg">Découvrez les projets sur lesquels j'ai travaillé</p>
+          <p className="text-gray-400 text-lg">{t("Découvrez les projets sur lesquels j'ai travaillé")}</p>
         </div>
 
         {/* Filters with animated underline */}
@@ -143,7 +145,7 @@ export default function Projects() {
                   <h3 className="text-xl font-bold text-white mb-2 group-hover:text-cyan-400 transition-colors duration-300">
                     {project.title}
                   </h3>
-                  <p className="text-gray-400 text-sm mb-4 line-clamp-2">{project.description}</p>
+                  <p className="text-gray-400 text-sm mb-4 line-clamp-2">{t(project.description)}</p>
 
                   {/* Technologies */}
                   <div className="flex flex-wrap gap-2 mb-4">
@@ -164,7 +166,7 @@ export default function Projects() {
                       className="flex-1 flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white py-2.5 rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all text-sm hover:scale-105"
                     >
                       <ExternalLink size={16} />
-                      Voir
+                      {t('Voir')}
                     </a>
                     <a
                       href="https://github.com/MahdiSenpai"
@@ -173,7 +175,7 @@ export default function Projects() {
                       className="flex-1 flex items-center justify-center gap-2 border border-cyan-500/30 text-cyan-400 py-2.5 rounded-lg font-semibold hover:border-cyan-500/60 hover:bg-cyan-500/10 transition-all text-sm hover:scale-105"
                     >
                       <Github size={16} />
-                      Code
+                      {t('Code')}
                     </a>
                   </div>
                 </div>
