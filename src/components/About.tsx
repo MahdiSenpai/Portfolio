@@ -56,8 +56,8 @@ export default function About() {
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition-opacity duration-500" />
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-0 group-hover:opacity-30 transition-opacity duration-700 animate-pulse" />
             <img
-              src="https://images.pexels.com/photos/14541037/pexels-photo-14541037.jpeg"
-              alt="Personne travaillant devant un ordinateur dans un bureau sombre — photo provisoire d’Alan Quirván sur Pexels"
+              src="https://images.pexels.com/photos/9158773/pexels-photo-9158773.jpeg"
+              alt="Personne travaillant devant un ordinateur — photo provisoire sur Pexels"
               className="relative rounded-2xl shadow-2xl w-full group-hover:scale-[1.02] transition-transform duration-500"
             />
             {/* Floating badge */}
