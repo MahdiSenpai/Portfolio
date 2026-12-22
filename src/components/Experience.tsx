@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Briefcase, MapPin, CalendarDays } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 function useReveal() {
   const ref = useRef<HTMLElement>(null);
@@ -76,6 +77,7 @@ const experiences = [
 ];
 
 export default function Experience() {
+  const { t } = useLanguage();
   const { ref, isVisible } = useReveal();
 
   return (
@@ -83,10 +85,10 @@ export default function Experience() {
       <div className="max-w-6xl mx-auto">
         <div className={`text-center mb-16 ${isVisible ? 'animate-slide-in-up' : 'opacity-0'}`}>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-            Mes <span className="shimmer-text">Expériences professionnelles</span>
+            {t('Mes')} <span className="shimmer-text">{t('Expériences professionnelles')}</span>
           </h2>
           <p className="text-gray-400 text-lg">
-            Un parcours entre data, systèmes d’information, industrie et management.
+            {t('Un parcours entre data, systèmes d’information, industrie et management.')}
           </p>
         </div>
 
@@ -109,11 +111,11 @@ export default function Experience() {
                     <div>
                       <div className="flex flex-wrap items-center gap-2 mb-2">
                         <span className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-                          {experience.type}
+                          {t(experience.type)}
                         </span>
                         {experience.current && (
                           <span className="text-xs font-bold text-emerald-400 bg-emerald-400/10 px-2.5 py-1 rounded-full border border-emerald-400/20">
-                            EN POSTE
+                            {t('EN POSTE')}
                           </span>
                         )}
                       </div>
@@ -133,15 +135,15 @@ export default function Experience() {
                     </div>
                   </div>
 
-                  <p className="text-gray-300 leading-relaxed mb-5">{experience.summary}</p>
+                  <p className="text-gray-300 leading-relaxed mb-5">{t(experience.summary)}</p>
 
                   <div className="mb-5">
-                    <h4 className="text-white font-semibold mb-3">Missions et réalisations</h4>
+                    <h4 className="text-white font-semibold mb-3">{t('Missions et réalisations')}</h4>
                     <ul className="space-y-2.5">
                       {experience.achievements.map((achievement) => (
                         <li key={achievement} className="flex gap-3 text-sm sm:text-base text-gray-300 leading-relaxed">
                           <span className="text-cyan-400 mt-1 shrink-0">▹</span>
-                          <span>{achievement}</span>
+                          <span>{t(achievement)}</span>
                         </li>
                       ))}
                     </ul>
