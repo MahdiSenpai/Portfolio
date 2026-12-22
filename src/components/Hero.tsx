@@ -1,5 +1,6 @@
 import { Download, Mail } from 'lucide-react';
 import { useEffect, useState, useRef } from 'react';
+import { useLanguage } from '../context/LanguageContext';
 
 function useCountUp(end: number, duration: number, start: boolean) {
   const [count, setCount] = useState(0);
@@ -28,6 +29,7 @@ function useCountUp(end: number, duration: number, start: boolean) {
 }
 
 export default function Hero() {
+  const { t } = useLanguage();
   const [isVisible, setIsVisible] = useState(false);
   const [statsVisible, setStatsVisible] = useState(false);
 
@@ -65,7 +67,7 @@ export default function Hero() {
         >
           <div className="inline-block mb-6">
             <span className="text-cyan-400 text-sm font-semibold tracking-[0.3em] uppercase px-4 py-2 border border-cyan-500/30 rounded-full bg-cyan-500/5 animate-pulse">
-              À L'ÉCOUTE DE NOUVELLES OPPORTUNITÉS
+              {t('À L'ÉCOUTE DE NOUVELLES OPPORTUNITÉS')}
             </span>
           </div>
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold text-white mb-4 leading-tight">
@@ -80,7 +82,7 @@ export default function Hero() {
           }`}
         >
           <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-200 font-semibold mb-4 leading-snug">
-            Chef de projet SI <span className="text-cyan-400">|</span> Data Analyst &amp; BI <span className="text-cyan-400">|</span> Data Manager
+            {t('Chef de projet SI')} <span className="text-cyan-400">|</span> {t('Data Analyst & BI')} <span className="text-cyan-400">|</span> {t('Data Manager')}
           </h2>
           <p className="text-gray-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
             Je fais le lien entre les enjeux métiers, les systèmes d'information et la donnée pour
@@ -89,7 +91,7 @@ export default function Hero() {
           </p>
           <div className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-emerald-300 bg-emerald-400/10 border border-emerald-400/25 rounded-full px-4 py-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            Ouvert aux opportunités en CDI
+            {t('Ouvert aux opportunités en CDI')}
           </div>
         </div>
 
@@ -101,15 +103,15 @@ export default function Hero() {
         >
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{projectCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Projets informatiques</p>
+            <p className="text-gray-500 text-xs mt-1">{t('Projets informatiques')}</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{itStudyCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Ans d'études en informatique</p>
+            <p className="text-gray-500 text-xs mt-1">{t('Ans d'études en informatique')}</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{dataExperienceCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Ans d'expérience professionnelle en tant que Data Manager &amp; BI</p>
+            <p className="text-gray-500 text-xs mt-1">{t('Ans d'expérience professionnelle en tant que Data Manager & BI')}</p>
           </div>
           </div>
 
@@ -124,14 +126,14 @@ export default function Hero() {
             className="group inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-8 py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-105"
           >
             <Download size={20} className="group-hover:animate-bounce" />
-            Télécharger mon CV
+            {t('Télécharger mon CV')}
           </a>
           <a
             href="#contact"
             className="group inline-flex items-center justify-center gap-2 border-2 border-cyan-400/50 text-cyan-400 px-8 py-3.5 rounded-xl font-semibold hover:bg-cyan-400/10 hover:border-cyan-400 transition-all hover:scale-105"
           >
             <Mail size={20} />
-            Me contacter
+            {t('Me contacter')}
           </a>
         </div>
 
