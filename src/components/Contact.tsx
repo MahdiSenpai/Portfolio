@@ -240,7 +240,7 @@ export default function Contact() {
                 <span className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <span className="relative flex items-center gap-2">
                   <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                  {isSending ? '{t('Envoi en cours...')}' : '{t('Envoyer le message')}'}
+                  {isSending ? t('Envoi en cours...') : t('Envoyer le message')}
                 </span>
               </button>
 
