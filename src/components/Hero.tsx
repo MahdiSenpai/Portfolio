@@ -81,7 +81,7 @@ export default function Hero() {
           }`}
         >
           <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-200 font-semibold mb-4 leading-snug">
-            Chef de projet SI <span className="text-cyan-400">|</span> Data Analyst <span className="text-cyan-400">|</span> Data Manager
+            Chef de projet SI <span className="text-cyan-400">|</span> Data Analyst &amp; BI <span className="text-cyan-400">|</span> Data Manager
           </h2>
           <p className="text-gray-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
             Je fais le lien entre les enjeux métiers, les systèmes d'information et la donnée pour
