@@ -13,7 +13,7 @@ export default function Footer() {
               El Mahdi
             </h3>
             <p className="text-gray-400 text-sm">
-              Étudiant passionné par la donnée et les systèmes d'information
+              {t('Étudiant passionné par la donnée et les systèmes d’information')}
             </p>
           </div>
 
@@ -65,7 +65,7 @@ export default function Footer() {
         <div className="border-t border-white/5 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center text-gray-500 text-sm">
             <p className="flex items-center gap-2">
-              Fait avec <Heart size={16} className="text-red-500" /> par El Mahdi DIRCHAOUI &copy; 2026
+              {t('Fait avec')} <Heart size={16} className="text-red-500" /> par El Mahdi DIRCHAOUI &copy; 2026
             </p>
             <p className="mt-4 sm:mt-0">{t('Tous droits réservés')}</p>
           </div>
