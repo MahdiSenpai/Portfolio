@@ -1,4 +1,5 @@
 import { Mail, Linkedin, Github, MessageSquare, Send, Phone } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 import { useState, useEffect, useRef } from 'react';
 
 function useReveal() {
@@ -18,6 +19,7 @@ function useReveal() {
 }
 
 export default function Contact() {
+  const { t } = useLanguage();
   const { ref, isVisible } = useReveal();
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
@@ -61,7 +63,7 @@ export default function Contact() {
       setFormData({ name: '', email: '', message: '' });
       window.setTimeout(() => setSubmitted(false), 5000);
     } catch {
-      setError("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email.");
+      setError("{t("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email.")}");
     } finally {
       setIsSending(false);
     }
@@ -98,7 +100,7 @@ export default function Contact() {
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
             Entrons en <span className="shimmer-text">Contact</span>
           </h2>
-          <p className="text-gray-400 text-lg">Parlons de vos projets et opportunités</p>
+          <p className="text-gray-400 text-lg">{t('Parlons de vos projets et opportunités')}</p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
@@ -107,7 +109,7 @@ export default function Contact() {
             <div>
               <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
                 <MessageSquare className="text-cyan-400 animate-float" />
-                Me contacter
+                {t('Me contacter')}
               </h3>
             </div>
 
@@ -141,7 +143,7 @@ export default function Contact() {
             </div>
 
             <div className="pt-8">
-              <h4 className="text-lg font-bold text-white mb-4">Réseaux Sociaux</h4>
+              <h4 className="text-lg font-bold text-white mb-4">{t('Réseaux Sociaux')}</h4>
               <div className="flex gap-4">
                 {[
                   {
@@ -178,7 +180,7 @@ export default function Contact() {
             <form onSubmit={handleSubmit} className="space-y-5">
               <div className="relative">
                 <label htmlFor="name" className={`block font-semibold mb-2 transition-colors duration-300 ${focusedField === 'name' ? 'text-cyan-400' : 'text-white'}`}>
-                  Votre nom
+                  {t('Votre nom')}
                 </label>
                 <input
                   type="text"
@@ -190,13 +192,13 @@ export default function Contact() {
                   onBlur={() => setFocusedField(null)}
                   required
                   className="w-full px-4 py-3 glass rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/50 focus:ring-2 focus:ring-cyan-500/20 transition-all"
-                  placeholder="Votre nom"
+                  placeholder={t("Votre nom")}
                 />
               </div>
 
               <div className="relative">
                 <label htmlFor="email" className={`block font-semibold mb-2 transition-colors duration-300 ${focusedField === 'email' ? 'text-cyan-400' : 'text-white'}`}>
-                  Votre email
+                  {t('Votre email')}
                 </label>
                 <input
                   type="email"
@@ -214,7 +216,7 @@ export default function Contact() {
 
               <div className="relative">
                 <label htmlFor="message" className={`block font-semibold mb-2 transition-colors duration-300 ${focusedField === 'message' ? 'text-cyan-400' : 'text-white'}`}>
-                  Votre message
+                  {t('Votre message')}
                 </label>
                 <textarea
                   id="message"
@@ -226,7 +228,7 @@ export default function Contact() {
                   required
                   rows={5}
                   className="w-full px-4 py-3 glass rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/50 focus:ring-2 focus:ring-cyan-500/20 transition-all resize-none"
-                  placeholder="Votre message..."
+                  placeholder={t("Votre message...")}
                 />
               </div>
 
@@ -238,13 +240,13 @@ export default function Contact() {
                 <span className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 <span className="relative flex items-center gap-2">
                   <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                  {isSending ? 'Envoi en cours...' : 'Envoyer le message'}
+                  {isSending ? '{t('Envoi en cours...')}' : '{t('Envoyer le message')}'}
                 </span>
               </button>
 
               {submitted && (
                 <div role="status" className="p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-lg text-emerald-400 text-sm text-center animate-scale-in">
-                  Message envoyé avec succès ! Merci de m'avoir contacté.
+                  {t('Message envoyé avec succès ! Merci de m'avoir contacté.')}
                 </div>
               )}
               {error && (
