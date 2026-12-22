@@ -11,7 +11,7 @@ export default function Header() {
       setIsScrolled(window.scrollY > 50);
 
       // Determine active section
-      const sections = ['home', 'about', 'education', 'projects', 'contact'];
+      const sections = ['home', 'about', 'experience', 'education', 'projects', 'contact'];
       for (const id of sections.reverse()) {
         const el = document.getElementById(id);
         if (el && el.getBoundingClientRect().top <= 150) {
@@ -28,6 +28,7 @@ export default function Header() {
   const navItems = [
     { label: 'Accueil', href: '#home', id: 'home' },
     { label: 'À propos', href: '#about', id: 'about' },
+    { label: 'Expériences', href: '#experience', id: 'experience' },
     { label: 'Formation', href: '#education', id: 'education' },
     { label: 'Projets', href: '#projects', id: 'projects' },
     { label: 'Contact', href: '#contact', id: 'contact' },
