@@ -67,7 +67,7 @@ export default function Hero() {
         >
           <div className="inline-block mb-6">
             <span className="text-cyan-400 text-sm font-semibold tracking-[0.3em] uppercase px-4 py-2 border border-cyan-500/30 rounded-full bg-cyan-500/5 animate-pulse">
-              {t('À L'ÉCOUTE DE NOUVELLES OPPORTUNITÉS')}
+              {t("À L’ÉCOUTE DE NOUVELLES OPPORTUNITÉS")}
             </span>
           </div>
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold text-white mb-4 leading-tight">
@@ -107,11 +107,11 @@ export default function Hero() {
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{itStudyCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">{t('Ans d'études en informatique')}</p>
+            <p className="text-gray-500 text-xs mt-1">{t("Ans d’études en informatique")}</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{dataExperienceCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">{t('Ans d'expérience professionnelle en tant que Data Manager & BI')}</p>
+            <p className="text-gray-500 text-xs mt-1">{t("Ans d’expérience professionnelle en tant que Data Manager & BI")}</p>
           </div>
           </div>
 
