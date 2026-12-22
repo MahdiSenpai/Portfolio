@@ -3,7 +3,13 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 export type Language = 'fr' | 'en' | 'ja' | 'it' | 'es';
 
 const translations: Record<Language, Record<string, string>> = {
-  fr: {},
+  fr: {
+    "ABOUT_P1": "Mon parcours a commencé au Maroc, où j’ai suivi trois années d’études supérieures : un BTS en deux ans, puis une licence professionnelle. À l’issue de cette formation, j’ai travaillé pendant deux ans et demi dans l’industrie agroalimentaire. Cette première expérience m’a apporté une connaissance concrète des environnements industriels, de leurs contraintes et de leurs enjeux opérationnels.",
+    "ABOUT_P2": "Je suis ensuite venu en France pour reprendre mes études et me spécialiser en informatique. J’ai intégré un BUT Informatique à l’IUT de Bayonne et du Pays Basque. Dès ma deuxième année, j’ai rejoint LAUAK en alternance, où j’ai progressivement orienté mon activité vers la gestion des données et la Business Intelligence.",
+    "ABOUT_P3": "J’ai poursuivi mon parcours en Master Consulting et Management des Systèmes d’Information (CMSI), toujours en alternance chez LAUAK. Ces expériences m’ont permis de développer mes compétences en Data Management, Business Intelligence, reporting, SQL et Power BI, ainsi qu’en analyse des besoins métiers et en pilotage de la performance.",
+    "ABOUT_P4": "Aujourd’hui, je cumule trois ans d’expérience en informatique, notamment dans des missions de Data Manager et de BI. Mon parcours associe ainsi une expérience de terrain dans l’industrie agroalimentaire à une expertise développée en informatique et en systèmes d’information.",
+    "ABOUT_GOAL": "Je souhaite aujourd’hui mettre cette double compétence métier et informatique au service d’une entreprise dans le cadre d’un CDI, sur des fonctions de Chef de projet SI, Data Analyst & BI ou Data Manager. Mon objectif est de contribuer à des projets concrets, de valoriser les données et d’accompagner l’amélioration des systèmes d’information et de la performance."
+  },
   en: {
     "Baccalauréat Sciences Physiques": "Physical Sciences Baccalaureate",
     "Lycée Azhar": "Azhar High School",
