@@ -156,7 +156,7 @@ export default function Education() {
         <div className={`mt-16 glass rounded-xl p-8 glow-border ${isVisible ? 'animate-scale-in' : 'opacity-0'}`} style={{ animationDelay: '1.2s' }}>
           <h3 className="text-xl font-bold text-white mb-4">{t('Résumé du Parcours')}</h3>
           <p className="text-gray-300 leading-relaxed">
-            Mon parcours diversifié m'a permis de développer une vision holistique combinant expertise technique en informatique, compétences en management et compréhension métier. De mes débuts en sciences physiques à ma spécialisation en informatique et management des systèmes d'information, j'ai acquis une polyvalence rare et une capacité d'adaptation exceptionnelle aux environnements dynamiques.
+            {t('Mon parcours diversifié m\'a permis de développer une vision holistique combinant expertise technique en informatique, compétences en management et compréhension métier. De mes débuts en sciences physiques à ma spécialisation en informatique et management des systèmes d\'information, j\'ai acquis une polyvalence rare et une capacité d\'adaptation exceptionnelle aux environnements dynamiques.')}
           </p>
         </div>
       </div>
