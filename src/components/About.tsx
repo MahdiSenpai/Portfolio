@@ -69,25 +69,25 @@ export default function About() {
             </div>
 
             <p className="text-gray-300 leading-relaxed">
-              Professionnel de l'informatique orienté <span className="text-cyan-400 font-semibold">Data & Business Intelligence</span>, je m'intéresse à la manière dont les systèmes d'information et la donnée peuvent répondre concrètement aux enjeux des organisations. Mon approche consiste à comprendre les besoins métiers, les traduire en solutions fonctionnelles et faciliter leur mise en œuvre avec les équipes informatiques.
+              Mon parcours a commencé au <span className="text-cyan-400 font-semibold">Maroc</span>, où j'ai suivi trois années d'études supérieures : un <span className="text-cyan-400 font-semibold">BTS en deux ans</span>, puis une <span className="text-cyan-400 font-semibold">licence professionnelle</span>. À l'issue de cette formation, j'ai travaillé pendant <span className="text-cyan-400 font-semibold">2 ans et demi dans l'industrie agroalimentaire</span>. Cette première expérience m'a apporté une connaissance concrète des environnements industriels, de leurs contraintes et de leurs enjeux opérationnels.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Mon expérience chez <span className="text-cyan-400 font-semibold">LAUAK, dans le secteur aéronautique</span>, m'a permis de travailler sur des sujets de gestion et de fiabilisation des données, de reporting et de pilotage de la performance. J'y contribue notamment à la structuration d'indicateurs clés (KPI) et à la conception de tableaux de bord avec <span className="text-cyan-400 font-semibold">Power BI</span>, en m'appuyant sur l'exploitation de données et les requêtes <span className="text-cyan-400 font-semibold">SQL</span>.
+              Je suis ensuite venu en <span className="text-cyan-400 font-semibold">France</span> pour reprendre mes études et me spécialiser en informatique. J'ai intégré un <span className="text-cyan-400 font-semibold">BUT Informatique à l'IUT de Bayonne et du Pays Basque</span>. Dès ma deuxième année, j'ai rejoint <span className="text-cyan-400 font-semibold">LAUAK</span> en alternance, où j'ai progressivement orienté mon activité vers la gestion des données et la Business Intelligence.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Ces missions m'ont appris à faire le lien entre les utilisateurs métiers, les besoins opérationnels et les équipes techniques : clarifier une demande, comprendre les données disponibles, définir des indicateurs pertinents et rendre l'information exploitable pour aider à la décision.
+              J'ai poursuivi mon parcours en <span className="text-cyan-400 font-semibold">Master Consulting et Management des Systèmes d'Information (CMSI)</span>, toujours en alternance chez LAUAK. Ces expériences m'ont permis de développer mes compétences en <span className="text-cyan-400 font-semibold">Data Management, Business Intelligence, reporting, SQL et Power BI</span>, ainsi qu'en analyse des besoins métiers et en pilotage de la performance.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Mon parcours m'a également permis de développer des compétences en <span className="text-cyan-400 font-semibold">analyse de données, Business Intelligence, gestion de projet et management des systèmes d'information</span>. Je souhaite aujourd'hui mettre cette double vision métier et technique au service d'une organisation dans le cadre d'un <span className="text-cyan-400 font-semibold">CDI</span>.
+              Aujourd'hui, je cumule <span className="text-cyan-400 font-semibold">3 ans d'expérience en informatique</span>, notamment dans des missions de Data Manager et de BI. Mon parcours associe ainsi une expérience de terrain dans l'industrie agroalimentaire à une expertise développée en informatique et en systèmes d'information.
             </p>
 
             <div className="pt-4">
-              <h4 className="text-white font-semibold mb-3">Mon objectif</h4>
+              <h4 className="text-white font-semibold mb-3">Mon objectif professionnel</h4>
               <p className="text-gray-400">
-                Accompagner les projets de transformation des systèmes d'information, améliorer le pilotage de l'activité grâce à la donnée et contribuer à la mise en place de solutions utiles, fiables et adaptées aux besoins métiers.
+                Je souhaite aujourd'hui mettre cette double compétence métier et informatique au service d'une entreprise dans le cadre d'un <span className="text-cyan-400 font-semibold">CDI</span>, sur des fonctions de Chef de projet SI, Data Analyst & BI ou Data Manager. Mon objectif est de contribuer à des projets concrets, de valoriser les données et d'accompagner l'amélioration des systèmes d'information et de la performance.
               </p>
             </div>
             </div>
