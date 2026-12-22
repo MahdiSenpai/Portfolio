@@ -83,7 +83,7 @@ export default function Header() {
           </div>
 
           <button
-            onClick={() => setIsOpen(!isOpen)
+            onClick={() => setIsOpen(!isOpen)}
             className="md:hidden text-gray-300 hover:text-cyan-400 transition-colors hover:scale-110"
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
