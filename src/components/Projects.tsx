@@ -182,24 +182,7 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* Stats with count-up */}
-        <div className="grid grid-cols-3 gap-4 mt-16">
-          {[
-            { number: '6+', label: 'Projets complétés', icon: '🚀' },
-            { number: '9+', label: 'Langages maîtrisés', icon: '💻' },
-            { number: '4+', label: "Années d'études", icon: '📚' },
-          ].map((stat, i) => (
-            <div
-              key={i}
-              className={`text-center glass glass-hover rounded-xl p-6 transition-all hover:scale-105 magnetic-hover ${isVisible ? 'animate-slide-in-up' : 'opacity-0'}`}
-              style={{ animationDelay: `${1 + i * 0.15}s` }}
-            >
-              <span className="text-2xl block mb-2">{stat.icon}</span>
-              <p className="text-3xl font-bold shimmer-text">{stat.number}</p>
-              <p className="text-gray-400 text-sm mt-2">{stat.label}</p>
-            </div>
-          ))}
-        </div>
+
       </div>
     </section>
   );
