@@ -8,6 +8,7 @@ import Projects from './components/Projects';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ParticleBackground from './components/ParticleBackground';
+import { LanguageProvider } from './context/LanguageContext';
 
 function App() {
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -24,6 +25,7 @@ function App() {
   }, []);
 
   return (
+    <LanguageProvider>
     <div className="min-h-screen relative">
       <ParticleBackground />
 
@@ -56,6 +58,7 @@ function App() {
         <Footer />
       </div>
     </div>
+    </LanguageProvider>
   );
 }
 
