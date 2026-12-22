@@ -20,10 +20,12 @@ export default function About() {
   const { ref, isVisible } = useReveal();
 
   const skills = [
-    { category: 'Data & Analytics', items: ['Python', 'SQL/PLSQL', 'Data Analysis'], percent: 90 },
-    { category: 'Backend', items: ['Java', 'PHP', 'Laravel'], percent: 85 },
-    { category: 'Frontend', items: ['HTML/CSS', 'JavaScript', 'React'], percent: 80 },
-    { category: 'Systèmes', items: ['Unix/Linux', 'C/C++', 'Gestion de Projet'], percent: 88 },
+    { category: 'Data & Business Intelligence', items: ['Power BI', 'Tableaux de bord', 'Reporting', 'Analyse de données', 'KPI'] },
+    { category: 'Bases de données', items: ['SQL', 'SQL Server', 'Requêtes SQL', 'Extraction et exploitation des données'] },
+    { category: 'Outils Data', items: ['Talend', 'Excel', 'Intégration et transformation des données'] },
+    { category: 'Systèmes d’information', items: ['Data Management', 'ERP', 'Gestion de la performance du SI', 'Qualité des données'] },
+    { category: 'Gestion de projet', items: ['Analyse des besoins', 'Coordination', 'Suivi de projet', 'Relation avec les métiers'] },
+    { category: 'Développement', items: ['Python', 'Java', 'PHP', 'JavaScript', 'C/C++', 'HTML', 'CSS', 'Laravel', 'React'] },
   ];
 
   const interests = [
@@ -104,17 +106,7 @@ export default function About() {
                   className="glass glass-hover rounded-xl p-5 transition-all magnetic-hover"
                   style={{ animationDelay: `${i * 0.1}s` }}
                 >
-                  <div className="flex justify-between items-center mb-3">
-                    <p className="text-cyan-400 font-semibold">{skillGroup.category}</p>
-                    <span className="text-cyan-400/70 text-sm font-mono">{skillGroup.percent}%</span>
-                  </div>
-                  {/* Progress bar */}
-                  <div className="h-1.5 bg-slate-700/50 rounded-full overflow-hidden mb-3">
-                    <div
-                      className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full skill-bar"
-                      style={{ width: `${skillGroup.percent}%`, animationDelay: `${0.5 + i * 0.2}s` }}
-                    />
-                  </div>
+                  <p className="text-cyan-400 font-semibold mb-3">{skillGroup.category}</p>
                   <div className="flex flex-wrap gap-2">
                     {skillGroup.items.map((skill) => (
                       <span
