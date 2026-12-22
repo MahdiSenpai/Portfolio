@@ -180,15 +180,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
-      <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2">
-        <div className="flex flex-col items-center gap-2">
-          <span className="text-gray-500 text-xs tracking-widest uppercase">Scroll</span>
-          <div className="w-6 h-10 border-2 border-gray-600/50 rounded-full flex justify-center p-1">
-            <div className="w-1.5 h-3 bg-cyan-400 rounded-full animate-bounce" />
-          </div>
-        </div>
-      </div>
     </section>
   );
 }
