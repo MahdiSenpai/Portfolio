@@ -101,10 +101,6 @@ export default function Hero() {
         >
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
             <p className="text-2xl font-bold shimmer-text">{projectCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Projets</p>
-          </div>
-          <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
-            <p className="text-2xl font-bold shimmer-text">{projectCount}+</p>
             <p className="text-gray-500 text-xs mt-1">Projets informatiques</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
@@ -116,7 +112,6 @@ export default function Hero() {
             <p className="text-gray-500 text-xs mt-1">Ans d'expérience professionnelle en tant que Data Manager &amp; BI</p>
           </div>
           </div>
-        </div>
 
         <div
           className={`flex flex-col sm:flex-row gap-4 justify-center items-center transform transition-all duration-1000 delay-500 ${
