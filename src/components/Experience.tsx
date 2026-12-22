@@ -98,7 +98,7 @@ export default function Experience() {
           <div className="space-y-8">
             {experiences.map((experience, index) => (
               <article
-                key={experience.company}
+                key={t(experience.company)}
                 className={`relative pl-10 sm:pl-14 ${isVisible ? 'animate-slide-in-up' : 'opacity-0'}`}
                 style={{ animationDelay: `${0.15 + index * 0.18}s` }}
               >
@@ -119,18 +119,18 @@ export default function Experience() {
                           </span>
                         )}
                       </div>
-                      <h3 className="text-xl sm:text-2xl font-bold text-white">{experience.role}</h3>
+                      <h3 className="text-xl sm:text-2xl font-bold text-white">{t(experience.role)}</h3>
                       <p className="text-cyan-400 font-semibold text-lg mt-1">{experience.company}</p>
                     </div>
 
                     <div className="flex flex-col gap-2 text-sm text-gray-400 lg:items-end shrink-0">
                       <span className="inline-flex items-center gap-2">
                         <CalendarDays size={15} className="text-cyan-400" />
-                        {experience.period}
+                        {t(experience.period)}
                       </span>
                       <span className="inline-flex items-center gap-2">
                         <MapPin size={15} className="text-cyan-400" />
-                        {experience.location}
+                        {t(experience.location)}
                       </span>
                     </div>
                   </div>
@@ -151,7 +151,7 @@ export default function Experience() {
 
                   <div className="flex flex-wrap gap-2 pt-4 border-t border-white/10">
                     {experience.tags.map((tag) => (
-                      <span key={tag} className="text-xs sm:text-sm bg-cyan-500/10 text-cyan-300 px-3 py-1.5 rounded-lg border border-cyan-500/20">
+                      <span key={t(tag)} className="text-xs sm:text-sm bg-cyan-500/10 text-cyan-300 px-3 py-1.5 rounded-lg border border-cyan-500/20">
                         {tag}
                       </span>
                     ))}
