@@ -69,22 +69,27 @@ export default function About() {
             </div>
 
             <p className="text-gray-300 leading-relaxed">
-              Passionné par la <span className="text-cyan-400 font-semibold">donnée</span> et les <span className="text-cyan-400 font-semibold">systèmes d'information</span>, je recherche une opportunité professionnelle en tant que Chef de projet, Data Analyst ou Data Manager.
+              Professionnel de l'informatique orienté <span className="text-cyan-400 font-semibold">Data & Business Intelligence</span>, je m'intéresse à la manière dont les systèmes d'information et la donnée peuvent répondre concrètement aux enjeux des organisations. Mon approche consiste à comprendre les besoins métiers, les traduire en solutions fonctionnelles et faciliter leur mise en œuvre avec les équipes informatiques.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Fort de plus de <span className="text-cyan-400 font-semibold">5 ans d'expérience dans l'informatique</span>, de <span className="text-cyan-400 font-semibold">3 ans dans l'industrie agroalimentaire</span> et de plus de <span className="text-cyan-400 font-semibold">4 ans d'études supérieures</span>, j'ai développé une double compréhension des enjeux techniques et des réalités métier.
+              Mon expérience chez <span className="text-cyan-400 font-semibold">LAUAK, dans le secteur aéronautique</span>, m'a permis de travailler sur des sujets de gestion et de fiabilisation des données, de reporting et de pilotage de la performance. J'y contribue notamment à la structuration d'indicateurs clés (KPI) et à la conception de tableaux de bord avec <span className="text-cyan-400 font-semibold">Power BI</span>, en m'appuyant sur l'exploitation de données et les requêtes <span className="text-cyan-400 font-semibold">SQL</span>.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              Mes compétences couvrent l'analyse de données, la Business Intelligence, la gestion de projet et les systèmes d'information. Je souhaite mettre cette expérience au service d'une entreprise dans le cadre d'un <span className="text-cyan-400 font-semibold">CDI</span>.
+              Ces missions m'ont appris à faire le lien entre les utilisateurs métiers, les besoins opérationnels et les équipes techniques : clarifier une demande, comprendre les données disponibles, définir des indicateurs pertinents et rendre l'information exploitable pour aider à la décision.
+            </p>
+
+            <p className="text-gray-300 leading-relaxed">
+              Mon parcours m'a également permis de développer des compétences en <span className="text-cyan-400 font-semibold">analyse de données, Business Intelligence, gestion de projet et management des systèmes d'information</span>. Je souhaite aujourd'hui mettre cette double vision métier et technique au service d'une organisation dans le cadre d'un <span className="text-cyan-400 font-semibold">CDI</span>.
             </p>
 
             <div className="pt-4">
-              <h4 className="text-white font-semibold mb-3">Objectif professionnel</h4>
+              <h4 className="text-white font-semibold mb-3">Mon objectif</h4>
               <p className="text-gray-400">
-                Intégrer une entreprise innovante afin de mettre à profit mes compétences en data et gestion de projet, et évoluer dans des environnements stimulants orientés transformation digitale.
+                Accompagner les projets de transformation des systèmes d'information, améliorer le pilotage de l'activité grâce à la donnée et contribuer à la mise en place de solutions utiles, fiables et adaptées aux besoins métiers.
               </p>
+            </div>
             </div>
           </div>
         </div>
