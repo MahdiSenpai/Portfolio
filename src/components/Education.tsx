@@ -1,4 +1,5 @@
 import { useEffect, useState, useRef } from 'react';
+import { useLanguage } from '../context/LanguageContext';
 
 function useReveal() {
   const ref = useRef<HTMLDivElement>(null);
@@ -17,6 +18,7 @@ function useReveal() {
 }
 
 export default function Education() {
+  const { t } = useLanguage();
   const { ref, isVisible } = useReveal();
 
   const education = [
@@ -75,9 +77,9 @@ export default function Education() {
       <div className="max-w-6xl mx-auto">
         <div className={`text-center mb-16 ${isVisible ? 'animate-slide-in-up' : 'opacity-0'}`}>
           <h2 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-            Ma <span className="shimmer-text">Formation</span>
+            {t('Ma')} <span className="shimmer-text">{t('Formation')}</span>
           </h2>
-          <p className="text-gray-400 text-lg">Mon parcours académique</p>
+          <p className="text-gray-400 text-lg">{t('Mon parcours académique')}</p>
         </div>
 
         <div className="relative">
@@ -134,14 +136,14 @@ export default function Education() {
                         <span className="text-gray-500 text-xs font-mono">{edu.year}</span>
                         {edu.current && (
                           <span className="text-xs font-bold text-cyan-400 bg-cyan-400/10 px-3 py-1 rounded-full border border-cyan-500/30 pulse-glow">
-                            EN COURS
+                            {t('EN COURS')}
                           </span>
                         )}
                       </div>
-                      <h3 className="text-xl font-bold text-white mb-1 group-hover:text-cyan-400 transition-colors">{edu.degree}</h3>
-                      <p className="text-cyan-400 font-semibold text-lg">{edu.school}</p>
-                      {edu.specialty && <p className="text-gray-400 text-sm mt-1">{edu.specialty}</p>}
-                      <p className="text-gray-500 text-sm mt-2">{edu.location}</p>
+                      <h3 className="text-xl font-bold text-white mb-1 group-hover:text-cyan-400 transition-colors" >{t(edu.degree)}</h3>
+                      <p className="text-cyan-400 font-semibold text-lg">{t(edu.school)}</p>
+                      {edu.specialty && <p className="text-gray-400 text-sm mt-1">{t(edu.specialty)}</p>}
+                      <p className="text-gray-500 text-sm mt-2">{t(edu.location)}</p>
                     </div>
                   </div>
                 </div>
@@ -152,7 +154,7 @@ export default function Education() {
 
         {/* Summary card */}
         <div className={`mt-16 glass rounded-xl p-8 glow-border ${isVisible ? 'animate-scale-in' : 'opacity-0'}`} style={{ animationDelay: '1.2s' }}>
-          <h3 className="text-xl font-bold text-white mb-4">Résumé du Parcours</h3>
+          <h3 className="text-xl font-bold text-white mb-4">{t('Résumé du Parcours')}</h3>
           <p className="text-gray-300 leading-relaxed">
             Mon parcours diversifié m'a permis de développer une vision holistique combinant expertise technique en informatique, compétences en management et compréhension métier. De mes débuts en sciences physiques à ma spécialisation en informatique et management des systèmes d'information, j'ai acquis une polyvalence rare et une capacité d'adaptation exceptionnelle aux environnements dynamiques.
           </p>
