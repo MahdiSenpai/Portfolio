@@ -56,8 +56,8 @@ export default function About() {
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition-opacity duration-500" />
             <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-500 rounded-2xl blur opacity-0 group-hover:opacity-30 transition-opacity duration-700 animate-pulse" />
             <img
-              src={`${import.meta.env.BASE_URL}portfolio-photo.jpg`}
-              alt="Profile"
+              src="https://images.pexels.com/photos/9158773/pexels-photo-9158773.jpeg?cs=srgb&dl=pexels-mikhail-nilov-9158773.jpg&fm=jpg"
+              alt="Personne assise à son bureau, photographiée de dos — photo provisoire de Mikhail Nilov sur Pexels"
               className="relative rounded-2xl shadow-2xl w-full group-hover:scale-[1.02] transition-transform duration-500"
             />
             {/* Floating badge */}
