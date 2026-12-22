@@ -32,9 +32,8 @@ export default function Hero() {
   const [statsVisible, setStatsVisible] = useState(false);
 
   const projectCount = useCountUp(15, 2000, statsVisible);
-  const langCount = useCountUp(10, 2000, statsVisible);
-  const itYearsCount = useCountUp(5, 2000, statsVisible);
-  const agroStudyCount = useCountUp(3, 2000, statsVisible);
+  const itStudyCount = useCountUp(5, 2000, statsVisible);
+  const dataExperienceCount = useCountUp(3, 2000, statsVisible);
 
   useEffect(() => {
     setIsVisible(true);
@@ -105,16 +104,17 @@ export default function Hero() {
             <p className="text-gray-500 text-xs mt-1">Projets</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
-            <p className="text-2xl font-bold shimmer-text">{langCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Langages informatiques</p>
+            <p className="text-2xl font-bold shimmer-text">{projectCount}+</p>
+            <p className="text-gray-500 text-xs mt-1">Projets informatiques</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
-            <p className="text-2xl font-bold shimmer-text">{itYearsCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Ans en informatique</p>
+            <p className="text-2xl font-bold shimmer-text">{itStudyCount}+</p>
+            <p className="text-gray-500 text-xs mt-1">Ans d'études en informatique</p>
           </div>
           <div className="glass rounded-xl p-4 text-center hover:border-cyan-500/40 transition-all hover:scale-105">
-            <p className="text-2xl font-bold shimmer-text">{agroStudyCount}+</p>
-            <p className="text-gray-500 text-xs mt-1">Ans d'études en agroalimentaire</p>
+            <p className="text-2xl font-bold shimmer-text">{dataExperienceCount}+</p>
+            <p className="text-gray-500 text-xs mt-1">Ans d'expérience professionnelle en tant que Data Manager &amp; BI</p>
+          </div>
           </div>
         </div>
 
