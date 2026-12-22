@@ -1,6 +1,8 @@
 import { Heart } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Footer() {
+  const { t } = useLanguage();
   return (
     <footer className="border-t border-cyan-500/10 py-12 px-4 sm:px-6 lg:px-8 bg-slate-950/80 backdrop-blur-sm">
       <div className="max-w-6xl mx-auto">
@@ -17,18 +19,18 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Liens rapides</h4>
+            <h4 className="text-white font-semibold mb-4">{t('Liens rapides')}</h4>
             <ul className="space-y-2 text-gray-400 text-sm">
-              <li><a href="#home" className="hover:text-cyan-400 transition-colors">Accueil</a></li>
-              <li><a href="#about" className="hover:text-cyan-400 transition-colors">À propos</a></li>
-              <li><a href="#projects" className="hover:text-cyan-400 transition-colors">Projets</a></li>
-              <li><a href="#contact" className="hover:text-cyan-400 transition-colors">Contact</a></li>
+              <li><a href="#home" className="hover:text-cyan-400 transition-colors">{t('Accueil')}</a></li>
+              <li><a href="#about" className="hover:text-cyan-400 transition-colors">{t('À propos')}</a></li>
+              <li><a href="#projects" className="hover:text-cyan-400 transition-colors">{t('Projets')}</a></li>
+              <li><a href="#contact" className="hover:text-cyan-400 transition-colors">{t('Contact')}</a></li>
             </ul>
           </div>
 
           {/* Social */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Me suivre</h4>
+            <h4 className="text-white font-semibold mb-4">{t('Me suivre')}</h4>
             <div className="flex gap-4">
               {[
                 {
@@ -65,7 +67,7 @@ export default function Footer() {
             <p className="flex items-center gap-2">
               Fait avec <Heart size={16} className="text-red-500" /> par El Mahdi DIRCHAOUI &copy; 2026
             </p>
-            <p className="mt-4 sm:mt-0">Tous droits réservés</p>
+            <p className="mt-4 sm:mt-0">{t('Tous droits réservés')}</p>
           </div>
         </div>
       </div>
