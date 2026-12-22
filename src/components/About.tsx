@@ -25,14 +25,15 @@ export default function About() {
     { category: 'Outils Data', items: ['Talend', 'Excel', 'Intégration et transformation des données'] },
     { category: 'Systèmes d’information', items: ['Data Management', 'ERP', 'Gestion de la performance du SI', 'Qualité des données'] },
     { category: 'Gestion de projet', items: ['Méthodes Agile', 'Cycle en V', 'Scrum', 'Kanban', 'Planification et suivi de projet', 'Analyse des besoins', 'Coordination', 'Relation avec les métiers'] },
-    { category: 'Développement', items: ['Python', 'Java', 'PHP', 'JavaScript', 'C/C++', 'HTML', 'CSS', 'Laravel', 'React'] },
+    { category: 'Développement', items: ['Python', 'Java', 'PHP', 'JavaScript', 'C/C++', 'HTML', 'CSS', 'Laravel', 'React', 'Unity', 'C#'] },
   ];
 
   const interests = [
-    { name: 'Camping', emoji: '⛺' },
-    { name: 'Voyages', emoji: '🌍' },
-    { name: 'Gaming', emoji: '🎮' },
-    { name: 'Innovation', emoji: '💡' },
+    { name: 'Veille technologique', description: 'Suivi des tendances en informatique, cloud, cybersécurité et technologies émergentes.', emoji: '💻' },
+    { name: 'Intelligence artificielle', description: "Intérêt pour les applications concrètes de l’IA et son intégration dans les systèmes d’information.", emoji: '🤖' },
+    { name: 'Développement de jeux vidéo & Gaming', description: 'Création de jeux vidéo avec Unity, exploration du game design, de la programmation et des mécaniques interactives.', emoji: '🎮' },
+    { name: 'Sport & développement personnel', description: 'Goût pour les défis, la discipline et le dépassement de soi.', emoji: '🏃' },
+    { name: 'Voyages & découverte culturelle', description: 'Ouverture d’esprit, découverte de nouveaux environnements et adaptation à différentes cultures.', emoji: '🌍' },
   ];
 
   return (
@@ -125,15 +126,16 @@ export default function About() {
           {/* Interests */}
           <div className={`${isVisible ? 'animate-slide-in-right' : 'opacity-0'}`} style={{ animationDelay: '0.4s' }}>
             <h3 className="text-2xl font-bold text-white mb-6">Centres d'Intérêt</h3>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {interests.map((interest, i) => (
                 <div
                   key={interest.name}
-                  className="glass glass-hover rounded-xl p-6 text-center transition-all transform hover:scale-110 hover:-translate-y-2 cursor-default group"
+                  className="glass glass-hover rounded-xl p-5 text-center transition-all transform hover:scale-[1.03] hover:-translate-y-1 cursor-default group"
                   style={{ animationDelay: `${0.6 + i * 0.1}s` }}
                 >
                   <span className="text-3xl block mb-2 group-hover:animate-bounce">{interest.emoji}</span>
                   <p className="text-white font-medium group-hover:text-cyan-400 transition-colors">{interest.name}</p>
+                  <p className="text-gray-400 text-sm mt-2 leading-relaxed">{interest.description}</p>
                 </div>
               ))}
             </div>
