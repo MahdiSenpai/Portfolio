@@ -246,7 +246,7 @@ export default function Contact() {
 
               {submitted && (
                 <div role="status" className="p-4 bg-emerald-500/10 border border-emerald-500/30 rounded-lg text-emerald-400 text-sm text-center animate-scale-in">
-                  {t('Message envoyé avec succès ! Merci de m'avoir contacté.')}
+                  {t("Message envoyé avec succès ! Merci de m'avoir contacté.")}
                 </div>
               )}
               {error && (
