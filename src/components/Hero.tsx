@@ -1,34 +1,5 @@
-import { ArrowRight, Download } from 'lucide-react';
+import { Download, Mail } from 'lucide-react';
 import { useEffect, useState, useRef } from 'react';
-
-function useTypingEffect(texts: string[], typingSpeed = 80, deletingSpeed = 40, pauseTime = 2000) {
-  const [displayText, setDisplayText] = useState('');
-  const [textIndex, setTextIndex] = useState(0);
-  const [isDeleting, setIsDeleting] = useState(false);
-
-  useEffect(() => {
-    const currentText = texts[textIndex];
-
-    const timeout = setTimeout(() => {
-      if (!isDeleting) {
-        setDisplayText(currentText.slice(0, displayText.length + 1));
-        if (displayText.length === currentText.length) {
-          setTimeout(() => setIsDeleting(true), pauseTime);
-        }
-      } else {
-        setDisplayText(currentText.slice(0, displayText.length - 1));
-        if (displayText.length === 0) {
-          setIsDeleting(false);
-          setTextIndex((prev) => (prev + 1) % texts.length);
-        }
-      }
-    }, isDeleting ? deletingSpeed : typingSpeed);
-
-    return () => clearTimeout(timeout);
-  }, [displayText, isDeleting, textIndex, texts, typingSpeed, deletingSpeed, pauseTime]);
-
-  return displayText;
-}
 
 function useCountUp(end: number, duration: number, start: boolean) {
   const [count, setCount] = useState(0);
@@ -59,11 +30,6 @@ function useCountUp(end: number, duration: number, start: boolean) {
 export default function Hero() {
   const [isVisible, setIsVisible] = useState(false);
   const [statsVisible, setStatsVisible] = useState(false);
-
-  const typedText = useTypingEffect(
-    ['Data Analyst', 'Chef de Projet', 'Data Owner', 'Consultant SI'],
-    70, 35, 1800
-  );
 
   const projectCount = useCountUp(15, 2000, statsVisible);
   const langCount = useCountUp(10, 2000, statsVisible);
@@ -100,7 +66,7 @@ export default function Hero() {
         >
           <div className="inline-block mb-6">
             <span className="text-cyan-400 text-sm font-semibold tracking-[0.3em] uppercase px-4 py-2 border border-cyan-500/30 rounded-full bg-cyan-500/5 animate-pulse">
-              Bienvenue sur mon portfolio
+              À L'ÉCOUTE DE NOUVELLES OPPORTUNITÉS
             </span>
           </div>
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-bold text-white mb-4 leading-tight">
@@ -114,19 +80,18 @@ export default function Hero() {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
           }`}
         >
-          <div className="h-10 flex items-center justify-center mb-4">
-            <h3 className="text-xl sm:text-2xl text-gray-300 font-light">
-              <span className="text-gray-400">Je suis </span>
-              <span className="text-cyan-400 font-semibold">
-                {typedText}
-                <span className="animate-pulse text-cyan-300">|</span>
-              </span>
-            </h3>
-          </div>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto leading-relaxed">
-            Passionné par la <span className="text-cyan-400 font-semibold">donnée</span> et les
-            <span className="text-cyan-400 font-semibold"> systèmes d'information</span> -- je transforme les données en leviers de décision stratégiques.
+          <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-200 font-semibold mb-4 leading-snug">
+            Chef de projet SI <span className="text-cyan-400">|</span> Data Analyst <span className="text-cyan-400">|</span> Data Manager
+          </h2>
+          <p className="text-gray-400 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
+            Je fais le lien entre les enjeux métiers, les systèmes d'information et la donnée pour
+            concevoir des solutions de pilotage fiables, faciliter la prise de décision et accompagner
+            la transformation digitale.
           </p>
+          <div className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-emerald-300 bg-emerald-400/10 border border-emerald-400/25 rounded-full px-4 py-2">
+            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            Ouvert aux opportunités en CDI
+          </div>
         </div>
 
         {/* Animated stats */}
@@ -159,23 +124,19 @@ export default function Hero() {
           }`}
         >
           <a
-            href="#projects"
-            className="group inline-flex items-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-8 py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-105 relative overflow-hidden"
-          >
-            <span className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            <span className="relative flex items-center gap-2">
-              Voir mes projets
-              <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-            </span>
-          </a>
-          <a
-            href="CV_mahdi_alt.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 border-2 border-cyan-400/50 text-cyan-400 px-8 py-3.5 rounded-xl font-semibold hover:bg-cyan-400/10 hover:border-cyan-400 transition-all hover:scale-105"
+            href={`${import.meta.env.BASE_URL}CV_mahdi_alt.pdf`}
+            download
+            className="group inline-flex items-center justify-center gap-2 bg-gradient-to-r from-blue-500 to-cyan-500 text-white px-8 py-3.5 rounded-xl font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all hover:scale-105"
           >
             <Download size={20} className="group-hover:animate-bounce" />
-            Télécharger le CV
+            Télécharger mon CV
+          </a>
+          <a
+            href="#contact"
+            className="group inline-flex items-center justify-center gap-2 border-2 border-cyan-400/50 text-cyan-400 px-8 py-3.5 rounded-xl font-semibold hover:bg-cyan-400/10 hover:border-cyan-400 transition-all hover:scale-105"
+          >
+            <Mail size={20} />
+            Me contacter
           </a>
         </div>
 
