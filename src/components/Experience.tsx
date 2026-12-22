@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { BriefcaseBusiness, MapPin, CalendarDays } from 'lucide-react';
+import { Briefcase, MapPin, CalendarDays } from 'lucide-react';
 
 function useReveal() {
   const ref = useRef<HTMLElement>(null);
@@ -39,7 +39,7 @@ const experiences = [
   },
   {
     role: 'Agent de production / Qualité',
-    company: 'Conserverie Gilbert Baradat',
+    company: 'Conserverie Gilbert Baradda',
     location: 'Itxassou, France',
     period: 'Août 2021 – Août 2022',
     type: 'Expérience professionnelle',
@@ -101,7 +101,7 @@ export default function Experience() {
                 style={{ animationDelay: `${0.15 + index * 0.18}s` }}
               >
                 <div className="absolute left-0 top-6 w-7 h-7 sm:w-10 sm:h-10 rounded-full bg-slate-900 border border-cyan-400/60 flex items-center justify-center shadow-lg shadow-cyan-500/10">
-                  <BriefcaseBusiness size={17} className="text-cyan-400" />
+                  <Briefcase size={17} className="text-cyan-400" />
                 </div>
 
                 <div className="glass glass-hover rounded-2xl p-5 sm:p-7 transition-all duration-300 hover:border-cyan-500/40">
