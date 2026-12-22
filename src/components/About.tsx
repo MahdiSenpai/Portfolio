@@ -24,7 +24,7 @@ export default function About() {
     { category: 'Bases de données', items: ['SQL', 'SQL Server', 'Requêtes SQL', 'Extraction et exploitation des données'] },
     { category: 'Outils Data', items: ['Talend', 'Excel', 'Intégration et transformation des données'] },
     { category: 'Systèmes d’information', items: ['Data Management', 'ERP', 'Gestion de la performance du SI', 'Qualité des données'] },
-    { category: 'Gestion de projet', items: ['Analyse des besoins', 'Coordination', 'Suivi de projet', 'Relation avec les métiers'] },
+    { category: 'Gestion de projet', items: ['Méthodes Agile', 'Cycle en V', 'Scrum', 'Kanban', 'Planification et suivi de projet', 'Analyse des besoins', 'Coordination', 'Relation avec les métiers'] },
     { category: 'Développement', items: ['Python', 'Java', 'PHP', 'JavaScript', 'C/C++', 'HTML', 'CSS', 'Laravel', 'React'] },
   ];
 
