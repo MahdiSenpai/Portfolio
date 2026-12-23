@@ -21,7 +21,7 @@ function useReveal() {
 export default function Contact() {
   const { t } = useLanguage();
   const { ref, isVisible } = useReveal();
-  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [submitted, setSubmitted] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [error, setError] = useState('');
@@ -48,8 +48,9 @@ export default function Contact() {
           template_id: 'template_0xao3dj',
           user_id: 'A1Zn6syEAiuT4yql2',
           template_params: {
-            name: formData.name,
-            email: formData.email,
+            from_name: formData.name,
+            from_email: formData.email,
+            subject: formData.subject,
             message: formData.message,
           },
         }),
@@ -60,7 +61,7 @@ export default function Contact() {
       }
 
       setSubmitted(true);
-      setFormData({ name: '', email: '', message: '' });
+      setFormData({ name: '', email: '', subject: '', message: '' });
       window.setTimeout(() => setSubmitted(false), 5000);
     } catch {
       setError(t("L’envoi a échoué. Merci de réessayer ou de me contacter directement par email."));
@@ -211,6 +212,24 @@ export default function Contact() {
                   required
                   className="w-full px-4 py-3 glass rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/50 focus:ring-2 focus:ring-cyan-500/20 transition-all"
                   placeholder="votre.email@example.com"
+                />
+              </div>
+
+              <div className="relative">
+                <label htmlFor="subject" className={`block font-semibold mb-2 transition-colors duration-300 ${focusedField === 'subject' ? 'text-cyan-400' : 'text-white'}`}>
+                  {t('Objet')}
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  value={formData.subject}
+                  onChange={handleChange}
+                  onFocus={() => setFocusedField('subject')}
+                  onBlur={() => setFocusedField(null)}
+                  required
+                  className="w-full px-4 py-3 glass rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-cyan-500/50 focus:ring-2 focus:ring-cyan-500/20 transition-all"
+                  placeholder={t('Objet de votre message')}
                 />
               </div>
 
